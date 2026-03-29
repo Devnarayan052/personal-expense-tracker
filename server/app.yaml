@@ -1,0 +1,5 @@
+runtime: nodejs18
+
+env_variables:
+  MONGO_URI: "mongodb+srv://devnarayansuman052_db_user:6gDwDnU2ScEnLPGS@cluster0.sl3rzfe.mongodb.net/emerald_ledger?retryWrites=true&w=majority&appName=Cluster0"
+  NODE_ENV: "production"
